@@ -1,37 +1,35 @@
 <div align="center">
-  <a href="https://github.com/othneildrew/Best-README-Template">
+  <a href="https://openclassrooms.com">
     <img src="https://upload.wikimedia.org/wikipedia/fr/0/0d/Logo_OpenClassrooms.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" alt="Logo" width="80" height="80">
   </a>
   <h3 align="center">OCR Projet 5 - Futurisys</h3>
   <p align="center">
     Déploiement d'une API de prédiction du risque de départ
     <br />
-    <a href="https://github.com/TOSThomas/OCR-P5-Futurisys"><strong>Explore »</strong></a>
+    <a href="https://github.com/TOSThomas/OCR-P5"><strong>Explore »</strong></a>
   </p>
 </div>
 
 ## Présentation
 
-Futurisys est une API de Machine Learning développée
-avec FastAPI permettant de prédire le risque de départ
-d'un salarié à partir de ses caractéristiques personnelles
-et professionnelles.
+L'entreprise Futurisys souhaite déployer ses modèles ML grâce à une API.
+Le projet porte donc sur le déploiement d'une API, d'une base de données, ainsi que la mise en oeuvre des bonnes pratiques git (git Actions, tags & branches).
 
 Le projet repose sur un modèle de régression logistique
-entraîné lors du Projet 4 et réutilisé dans cette API.
+entraîné lors du Projet 4, pour prédire le risque de départ d'un salarié à partir de ses caractéristiques personnelles et professionnielles.
 
 ## Technologies utilisées
-
+* **Technologies :**
 * [![Python][Python]][Python-url]
 * [![uv][uv]][uv-url]
 * [![FastAPI][FastAPI]][FastAPI-url]
-* [![Scikit-learn][Scikit-learn]][Scikit-learn-url]
-* [![Pandas][Pandas]][Pandas-url]
-* [![Pydantic][Pydantic]][Pydantic-url]
-* [![SQLAlchemy][SQLAlchemy]][SQLAlchemy-url]
 * [![PostgreSQL][PostgreSQL]][PostgreSQL-url]
-* [![Joblib][Joblib]][Joblib-url]
-* [![Pytest][Pytest]][Pytest-url]
+
+**Bibliothèques principales :**
+* Scikit-learn & Pandas
+* SQLAlchemy & Pydantic
+* Joblib
+* Pytest
 
 ## Architecture du projet
 
@@ -57,17 +55,11 @@ projet/
 
 ## Installation
 
-Cloner le projet :
-
-```bash
-git clone https://github.com/TOSThomas/OCR-P5-Futurisys.git
-cd futurisys
-```
-
 Installer les dépendances :
 ```
 uv sync --locked
 ```
+Ouvrir le fichier `.ipynb` et sélectionner l'environnement virtuel `.venv` comme Kernel.
 
 ## Configuration du .env
 
@@ -151,8 +143,11 @@ De ce fait, un tableau de bord et des visuels graphiques sont nécessaires, ains
 
 ## Documentation technique
 
-`docs/documentation_api.md`  
-`docs/documentation_modele.md`
+* [Documentation de l'API](docs/documentation_api.md)
+* [Documentation du modèle](docs/documentation_modele.md)
+
+
+<br />**Auteur :** Thomas TOUFFIC - [@TOSThomas](https://github.com/TOSThomas)
 
 [uv]: https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white
 [uv-url]: https://docs.astral.sh/uv/
@@ -163,23 +158,5 @@ De ce fait, un tableau de bord et des visuels graphiques sont nécessaires, ains
 [FastAPI]: https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white
 [FastAPI-url]: https://fastapi.tiangolo.com/
 
-[Scikit-learn]: https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white
-[Scikit-learn-url]: https://scikit-learn.org/
-
-[Pandas]: https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white
-[Pandas-url]: https://pandas.pydata.org/
-
-[Pydantic]: https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white
-[Pydantic-url]: https://docs.pydantic.dev/
-
-[SQLAlchemy]: https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white
-[SQLAlchemy-url]: https://www.sqlalchemy.org/
-
 [PostgreSQL]: https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white
 [PostgreSQL-url]: https://www.postgresql.org/
-
-[Joblib]: https://img.shields.io/badge/Joblib-333333?style=for-the-badge&logo=python&logoColor=white
-[Joblib-url]: https://joblib.readthedocs.io/
-
-[Pytest]: https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white
-[Pytest-url]: https://docs.pytest.org/
